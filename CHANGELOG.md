@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.5.1](https://github.com/LouisTrinczek/mealie-oauth-mcp/compare/v0.5.0...v0.5.1) (2026-12-04)
+
+
+### Dependencies
+
+* bump distroless/static-debian13 from `aafe993` to `8ce6dd8` ([#49](https://github.com/LouisTrinczek/mealie-oauth-mcp/issues/49)) ([60fc6c3](https://github.com/LouisTrinczek/mealie-oauth-mcp/commit/60fc6c3593851101b2e8acb2b25316dfdc832651))
+* bump github.com/modelcontextprotocol/go-sdk from 1.8.0 to 1.9.0 ([#58](https://github.com/LouisTrinczek/mealie-oauth-mcp/issues/58)) ([ce07df6](https://github.com/LouisTrinczek/mealie-oauth-mcp/commit/ce07df6a61b518dbe7c53e0010ea8c148e4109d8))
+* bump modernc.org/sqlite from 1.62.0 to 1.63.0 ([#57](https://github.com/LouisTrinczek/mealie-oauth-mcp/issues/57)) ([5990e34](https://github.com/LouisTrinczek/mealie-oauth-mcp/commit/5990e34efb6539a702f43326caf7c526a744e544))
+
 ## [0.5.0](https://github.com/LouisTrinczek/mealie-oauth-mcp/compare/v0.4.1...v0.5.0) (2026-11-22)
 
 
